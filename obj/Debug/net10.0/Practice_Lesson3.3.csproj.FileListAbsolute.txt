@@ -1,0 +1,14 @@
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/bin/Debug/net10.0/Practice_Lesson3.3
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/bin/Debug/net10.0/Practice_Lesson3.3.deps.json
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/bin/Debug/net10.0/Practice_Lesson3.3.runtimeconfig.json
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/bin/Debug/net10.0/Practice_Lesson3.3.dll
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/bin/Debug/net10.0/Practice_Lesson3.3.pdb
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/Practice_Lesson3.3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/Practice_Lesson3.3.AssemblyInfoInputs.cache
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/Practice_Lesson3.3.AssemblyInfo.cs
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/Practice_Lesson3.3.csproj.CoreCompileInputs.cache
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/Practice_Lesson3.3.dll
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/refint/Practice_Lesson3.3.dll
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/Practice_Lesson3.3.pdb
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/Practice_Lesson3.3.genruntimeconfig.cache
+/Users/jaidenfraser/Desktop/Tutoring/Practice Lesson 3/Practice Lesson 3.3/Practice_Lesson3.3/obj/Debug/net10.0/ref/Practice_Lesson3.3.dll
